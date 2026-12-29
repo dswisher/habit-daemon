@@ -1,0 +1,11 @@
+
+# IDE and C# build files
+bin
+obj
+
+.idea
+*.DotSettings.user
+
+# Silly Mac stuff
+.DS_Store
+

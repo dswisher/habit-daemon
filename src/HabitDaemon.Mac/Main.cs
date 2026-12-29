@@ -1,0 +1,17 @@
+using System;
+using AppKit;
+
+namespace HabitDaemon.Mac
+{
+    internal static class Program
+    {
+        private static void Main(string[] args)
+        {
+            var appDelegate = new AppDelegate();
+            NSApplication.SharedApplication.Delegate = appDelegate;
+
+            NSApplication.Main(args);
+            GC.KeepAlive(appDelegate);
+        }
+    }
+}

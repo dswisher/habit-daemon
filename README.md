@@ -26,3 +26,14 @@ dotnet run --project src/HabitDaemon.Mac
 `dotnet run` builds and launches the `.app` bundle. In Rider, open `HabitDaemon.slnx`, select **Debug**, and run **HabitDaemon.Mac**.
 
 Debug builds use ad-hoc signing for local use, so no Apple developer certificate is needed. The project keeps signing enabled even when Rider passes `EnableCodeSigning=False`.
+
+## Project Board
+
+Work is tracked as Markdown cards on the [project board](project-board/) using
+[markban](https://github.com/dswisher/markban). Run `markban view project-board`
+from the repository root to view the board.
+
+Card colors indicate the area of work:
+
+- `green` — UI: the menu bar, native menus, and notifications.
+- `blue` — API: fitness data access and integration.

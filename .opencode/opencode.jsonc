@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "card-plan": {
+      "description": "Plans project-board cards; writes only to .opencode/plan",
+      "mode": "primary",
+      "permissions": [
+        { "action": "edit", "resource": "*", "effect": "deny" },
+        { "action": "edit", "resource": ".opencode/plan/*", "effect": "allow" }
+      ]
+    },
+    "card-edit": {
+      "description": "Manipulate cards (files) in project-board.",
+      "mode": "primary",
+      "permissions": [
+        { "action": "edit", "resource": "*", "effect": "deny" },
+        { "action": "edit", "resource": "project-board", "effect": "allow" }
+      ]
+    }
+  }
+}

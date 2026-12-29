@@ -1,9 +1,15 @@
+// Copyright (c) Doug Swisher. All Rights Reserved.
+// Licensed under the MIT License. See LICENSE.md in the project root for license information.
+
 using System;
+using System.Diagnostics.CodeAnalysis;
 using AppKit;
 using Foundation;
 
 namespace HabitDaemon.Mac
 {
+    [SuppressMessage("Naming", "CA1711:Identifiers should not have incorrect suffix",
+        Justification = "AppDelegate is the conventional AppKit name for an NSApplicationDelegate subclass.")]
     [Register("AppDelegate")]
     public class AppDelegate : NSApplicationDelegate
     {
@@ -11,6 +17,7 @@ namespace HabitDaemon.Mac
 
         private NSStatusItem? statusItem;
         private int demoMinutes;
+
 
         public override void DidFinishLaunching(NSNotification notification)
         {
@@ -36,6 +43,7 @@ namespace HabitDaemon.Mac
 
             statusItem.Menu = menu;
         }
+
 
         public override void WillTerminate(NSNotification notification)
         {

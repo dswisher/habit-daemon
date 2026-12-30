@@ -11,6 +11,10 @@
         <TrimMode Condition="'$(Configuration)' == 'Release'">full</TrimMode>
     </PropertyGroup>
 
+    <ItemGroup>
+        <ProjectReference Include="../HabitDaemon.GoogleHealth/HabitDaemon.GoogleHealth.csproj" />
+    </ItemGroup>
+
     <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
         <EnableCodeSigning>true</EnableCodeSigning>
         <CodesignKey>-</CodesignKey>

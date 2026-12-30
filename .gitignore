@@ -9,3 +9,6 @@ obj
 # Silly Mac stuff
 .DS_Store
 
+# Local OAuth client configuration
+google-health-client.json
+

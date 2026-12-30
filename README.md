@@ -2,7 +2,7 @@
 
 Habit Daemon is a personal fitness and exercise-reminder app for macOS, built in C# with native AppKit.
 
-The menu bar proof of concept shows `Walk 0/20` without opening a window or adding a Dock icon. Click the label to add five demo minutes or quit. Native notifications, Fitbit integration, and the 2 PM reminder are still planned.
+The menu bar proof of concept shows `Walk 0/20` without opening a window or adding a Dock icon. Click the label to add five demo minutes or quit. An on-demand Google Health exercise diagnostic is available; native notifications and the 2 PM reminder are still planned.
 
 ## Prerequisites
 
@@ -24,6 +24,8 @@ dotnet run --project src/HabitDaemon.Mac
 ```
 
 `dotnet run` builds and launches the `.app` bundle. In Rider, open `HabitDaemon.slnx`, select **Debug**, and run **HabitDaemon.Mac**.
+
+See [Google Health API diagnostic setup](docs/fitbit-api-test.md) for OAuth configuration and use of the **Test Google Health access** menu command.
 
 Debug builds use ad-hoc signing for local use, so no Apple developer certificate is needed. The project keeps signing enabled even when Rider passes `EnableCodeSigning=False`.
 
